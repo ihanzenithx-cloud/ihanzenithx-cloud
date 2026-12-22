@@ -1,179 +1,248 @@
-<div align="center">
 
-<img width="100%" alt="IHAN ZENITHX - Cosmic Intelligence Lab" src="https://capsule-render.vercel.app/api?type=waving&height=280&color=0:030712,45:0B1120,75:8B5CF6,100:38BDF8&text=IHAN%20ZENITHX&fontColor=F8FAFC&fontSize=62&fontAlignY=36&desc=COSMIC%20INTELLIGENCE%20LAB&descSize=20&descAlignY=56&animation=fadeIn" />
-
-<img alt="Typing introduction" src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=500&size=22&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&width=600&height=45&lines=Learning+AI+%26+Machine+Learning;Writing+Python%2C+one+experiment+at+a+time;Curious+about+the+physics+of+the+universe;Aiming+for+Computational+Astrophysics" />
-
-<br/>
-
-<img alt="Python" src="https://img.shields.io/badge/Python-0B1120?style=for-the-badge&logo=python&logoColor=38BDF8" />
-<img alt="Machine Learning" src="https://img.shields.io/badge/Machine_Learning-0B1120?style=for-the-badge&logo=scikitlearn&logoColor=8B5CF6" />
-<img alt="Astrophysics" src="https://img.shields.io/badge/Astrophysics-0B1120?style=for-the-badge&logo=astra&logoColor=A78BFA" />
-
-<br/>
-
-<img alt="Profile views" src="https://komarev.com/ghpvc/?username=ihanzenithx-cloud&label=OBSERVERS&color=8B5CF6&style=flat-square" />
-
-<sub>Bangladesh &nbsp;·&nbsp; Student of intelligence and the universe</sub>
-
-</div>
-
----
-
-## `01` &nbsp; About the Lab
-
-<table>
-<tr>
-<td width="55%" valign="top">
-
-I'm **IHAN ZENITHX**, a learner from Bangladesh exploring where **artificial intelligence** meets the **physics of the cosmos**.
-
-I'm currently building my foundations in Python, mathematics and machine learning. My long-term ambition is **Computational Astrophysics**: using code and data to study how the universe works.
-
-This lab is my open notebook. Expect experiments, mistakes, fixes and steady progress.
-
-</td>
-<td width="45%" valign="top">
-
-| Field Notes | |
-|:--|:--|
-| **Base** | Bangladesh |
-| **Stage** | Learning |
-| **Focus** | Python and ML basics |
-| **Curiosity** | Astronomy, cosmology |
-| **Language of nature** | Mathematics |
-| **Destination** | Computational Astrophysics |
-
-</td>
-</tr>
-</table>
-
----
-
-## `02` &nbsp; AI Research Division
-
-> Areas I am studying and working toward.
-
-| Field | The question I'm exploring |
-|:--|:--|
-| **Artificial Intelligence** | What does it mean for a machine to reason? |
-| **Machine Learning** | How can a model learn patterns from examples? |
-| **Deep Learning** | What do layers of representation discover? |
-| **Neural Networks** | How do weights, gradients and loss fit together? |
-| **Data Science** | How do raw measurements become evidence? |
-
-<p align="center">
-<img alt="NumPy" src="https://img.shields.io/badge/NumPy-030712?style=flat-square&logo=numpy&logoColor=38BDF8" />
-<img alt="pandas" src="https://img.shields.io/badge/pandas-030712?style=flat-square&logo=pandas&logoColor=8B5CF6" />
-<img alt="Jupyter" src="https://img.shields.io/badge/Jupyter-030712?style=flat-square&logo=jupyter&logoColor=A78BFA" />
-</p>
-
----
-
-<img width="100%" alt="Cosmic Science Division" src="https://capsule-render.vercel.app/api?type=rect&height=90&color=0:030712,50:4C1D95,100:030712&text=COSMIC%20SCIENCE%20DIVISION&fontColor=F8FAFC&fontSize=26&animation=twinkling" />
-
-## `03` &nbsp; Observation Deck
-
-<table>
-<tr>
-<td width="33%" align="center" valign="top"><b>ASTROPHYSICS</b><br/><sub>The physical laws behind celestial objects</sub></td>
-<td width="33%" align="center" valign="top"><b>COSMOLOGY</b><br/><sub>Origin, expansion and fate of the universe</sub></td>
-<td width="33%" align="center" valign="top"><b>GALAXIES</b><br/><sub>Structure, motion and cosmic evolution</sub></td>
-</tr>
-<tr>
-<td align="center" valign="top"><b>BLACK HOLES</b><br/><sub>Gravity at its most extreme</sub></td>
-<td align="center" valign="top"><b>STELLAR EVOLUTION</b><br/><sub>How stars are born, live and die</sub></td>
-<td align="center" valign="top"><b>COMPUTATIONAL ASTRONOMY</b><br/><sub>Simulation and data as a telescope</sub></td>
-</tr>
-</table>
-
-### Flight Path
-
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'primaryColor':'#0B1120','primaryTextColor':'#F8FAFC','primaryBorderColor':'#8B5CF6','lineColor':'#38BDF8'}}}%%
-flowchart LR
-    A[Python + Mathematics] --> B[Scientific Computing]
-    B --> C[Machine Learning]
-    B --> D[Physics + Astronomy]
-    C --> E((Computational Astrophysics))
-    D --> E
-```
-
----
-
-## `04` &nbsp; Instruments
+<!-- ===================================================== -->
+<!-- IHAN ZENITHX | COSMIC INTELLIGENCE LAB                 -->
+<!-- GITHUB PROFILE README                                  -->
+<!-- ===================================================== -->
 
 <div align="center">
 
-**Currently learning**
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=280&color=0:020617,20:172554,45:1E40AF,70:4C1D95,100:020617&text=IHAN%20ZENITHX&fontSize=66&fontColor=FFFFFF&fontAlignY=38&desc=COSMIC%20INTELLIGENCE%20LAB&descSize=20&descAlignY=58&animation=twinkling" />
 
-<img alt="Python, Git, GitHub, VS Code" src="https://skillicons.dev/icons?i=py,git,github,vscode&theme=dark" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2500&pause=900&color=38BDF8&center=true&vCenter=true&width=750&height=55&lines=ARTIFICIAL+INTELLIGENCE;MACHINE+LEARNING;ASTRONOMY+%26+ASTROPHYSICS;PYTHON+DEVELOPMENT;EXPLORING+THE+UNKNOWN..." />
 
-**Interested in exploring**
+<br/>
 
-<img alt="scikit-learn, Anaconda, LaTeX, Linux" src="https://skillicons.dev/icons?i=sklearn,anaconda,latex,linux&theme=dark" />
+<img src="https://img.shields.io/badge/BASED_IN-BANGLADESH-0F172A?style=for-the-badge&labelColor=020617&color=2563EB"/>
+<img src="https://img.shields.io/badge/FOCUS-ARTIFICIAL_INTELLIGENCE-0F172A?style=for-the-badge&labelColor=020617&color=7C3AED"/>
+<img src="https://img.shields.io/badge/INTEREST-SPACE_SCIENCE-0F172A?style=for-the-badge&labelColor=020617&color=0284C7"/>
 
-**Future technologies**
+<br/><br/>
 
-<img alt="PyTorch, TensorFlow, C++, Docker" src="https://skillicons.dev/icons?i=pytorch,tensorflow,cpp,docker&theme=dark" />
-
-</div>
-
----
-
-## `05` &nbsp; Missions
-
-<table>
-<tr>
-<td width="50%" valign="top">
-<b>MISSION 01 · AI</b><br/>
-<sub>Reserved for my first documented machine learning experiment.</sub><br/><br/>
-<code>status: awaiting launch</code>
-</td>
-<td width="50%" valign="top">
-<b>MISSION 02 · COSMOS</b><br/>
-<sub>Reserved for my first Python study of astronomical data.</sub><br/><br/>
-<code>status: awaiting launch</code>
-</td>
-</tr>
-</table>
-
-<p align="center"><a href="https://github.com/ihanzenithx-cloud?tab=repositories">Browse all repositories →</a></p>
-
-<!--
-When a project is ready, replace a mission cell with this card
-and change REPOSITORY_NAME to the real repository name:
-
-<a href="https://github.com/ihanzenithx-cloud/REPOSITORY_NAME">
-  <img src="https://github-stats-extended.vercel.app/api/pin/?username=ihanzenithx-cloud&repo=REPOSITORY_NAME&bg_color=030712&title_color=38BDF8&text_color=94A3B8&icon_color=8B5CF6&hide_border=true" />
+<a href="https://github.com/ihanzenithx-cloud">
+<img src="https://komarev.com/ghpvc/?username=ihanzenithx-cloud&style=for-the-badge&color=2563EB&label=VISITORS"/>
 </a>
--->
-
----
-
-## `06` &nbsp; Telemetry
-
-<div align="center">
-
-<img height="170" alt="GitHub stats" src="https://github-stats-extended.vercel.app/api?username=ihanzenithx-cloud&show_icons=true&bg_color=030712&title_color=38BDF8&text_color=94A3B8&icon_color=8B5CF6&hide_border=true" />
-<img height="170" alt="Top languages" src="https://github-stats-extended.vercel.app/api/top-langs/?username=ihanzenithx-cloud&layout=compact&bg_color=030712&title_color=38BDF8&text_color=94A3B8&hide_border=true" />
-
-<img alt="Contribution streak" src="https://streak-stats.demolab.com?user=ihanzenithx-cloud&background=030712&ring=38BDF8&fire=8B5CF6&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=A78BFA&sideLabels=94A3B8&dates=94A3B8&hide_border=true" />
-
-<img width="100%" alt="Contribution graph" src="https://github-readme-activity-graph.vercel.app/graph?username=ihanzenithx-cloud&bg_color=030712&color=94A3B8&line=8B5CF6&point=38BDF8&area=true&area_color=8B5CF6&hide_border=true" />
-
-<img alt="GitHub trophies" src="https://github-trophies.vercel.app/?username=ihanzenithx-cloud&theme=algolia&no-frame=true&column=4&margin-w=8&margin-h=8" />
 
 </div>
 
 ---
 
 <div align="center">
+
+# ◈ THE DIGITAL UNIVERSE
+
+*Where intelligence meets infinity.*
+
+</div>
+
+## 01 / ABOUT THE CREATOR
+
+<img align="right" width="260" src="https://media.giphy.com/media/3o7qE1YN7aBOFPRw8E/giphy.gif" />
+
+Hi, I'm **Ihan** — a curious student from Bangladesh.
+
+I am exploring the fascinating intersection of computer science, artificial intelligence and astronomy.
+
+My journey is driven by curiosity, discipline and a desire to understand how the universe works.
+
+**My core interests**
+
+- Artificial Intelligence & Machine Learning
+- Python Programming
+- Astronomy & Astrophysics
+- Mathematics & Scientific Computing
+- Data Science & Technology
+
+<br clear="right"/>
+
+---
+
+## 02 / THE INTELLIGENCE LAB
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/01-ARTIFICIAL_INTELLIGENCE-020617?style=for-the-badge&logo=openai&logoColor=38BDF8"/>
+<img src="https://img.shields.io/badge/02-MACHINE_LEARNING-020617?style=for-the-badge&logo=tensorflow&logoColor=FF9D00"/>
+
+</div>
+
+**Artificial Intelligence**
+
+Exploring intelligent systems, algorithms, neural networks and the future of computing.
+
+**Machine Learning**
+
+Learning how machines discover patterns, process data and make predictions.
+
+**Scientific Computing**
+
+Using programming and mathematics to investigate complex scientific problems.
+
+---
+
+## 03 / THE COSMIC LAB
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/ASTRONOMY-020617?style=for-the-badge&logo=nasa&logoColor=38BDF8"/>
+<img src="https://img.shields.io/badge/ASTROPHYSICS-020617?style=for-the-badge&logo=googleearth&logoColor=A78BFA"/>
+<img src="https://img.shields.io/badge/COSMOLOGY-020617?style=for-the-badge&logo=atom&logoColor=38BDF8"/>
+
+</div>
+
+My curiosity extends beyond Earth.
+
+- 🌌 Galaxies and the large-scale universe
+- 🪐 Planetary science
+- ⭐ Stellar evolution
+- 🕳️ Black holes
+- 🔭 Observational astronomy
+- 🌠 Cosmology
+
+**Long-term vision:** Computational Astrophysics.
+
+---
+
+## 04 / TECHNOLOGY UNIVERSE
+
+<div align="center">
+
+### PROGRAMMING & DEVELOPMENT
+
+<img src="https://skillicons.dev/icons?i=python,html,css,js,git,github,vscode&theme=dark&perline=7"/>
+
+<br/><br/>
+
+### FUTURE EXPLORATION
+
+<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,numpy,pandas,linux&theme=dark&perline=6"/>
+
+<sub>Technologies I aim to explore as my skills develop.</sub>
+
+</div>
+
+---
+
+## 05 / CURRENT MISSION
+
+<div align="center">
+
+| FIELD | MISSION |
+|:---|:---|
+| 🐍 Python | Build strong programming foundations |
+| 🤖 AI | Understand intelligent systems |
+| 🧠 ML | Learn machine learning fundamentals |
+| 📐 Mathematics | Strengthen mathematical thinking |
+| 🌌 Astronomy | Explore astrophysics |
+| 💻 GitHub | Build and document projects |
+
+</div>
+
+---
+
+## 06 / PROJECT EXPLORATION
+
+<div align="center">
+
+<a href="https://github.com/ihanzenithx-cloud?tab=repositories">
+<img src="https://img.shields.io/badge/EXPLORE_ALL_PROJECTS-0B1120?style=for-the-badge&logo=github&logoColor=38BDF8"/>
+</a>
+
+</div>
+
+**THE AI DIVISION**
+
+Artificial intelligence experiments and machine learning projects.
+
+**THE PYTHON DIVISION**
+
+Programming experiments, algorithms and practical applications.
+
+**THE COSMIC DIVISION**
+
+Astronomy, space science and computational exploration.
+
+**THE DATA DIVISION**
+
+Scientific datasets, visualization and analysis.
+
+---
+
+## 07 / GITHUB PERFORMANCE
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=ihanzenithx-cloud&show_icons=true&hide_border=true&bg_color=050816&title_color=38BDF8&icon_color=A78BFA&text_color=CBD5E1&rank_icon=github&include_all_commits=true"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ihanzenithx-cloud&layout=compact&hide_border=true&bg_color=050816&title_color=38BDF8&text_color=CBD5E1"/>
+
+<br/><br/>
+
+<img width="85%" src="https://streak-stats.demolab.com?user=ihanzenithx-cloud&theme=tokyonight&hide_border=true&background=050816&ring=38BDF8&fire=A78BFA&currStreakLabel=38BDF8"/>
+
+</div>
+
+---
+
+## 08 / CONTRIBUTION CONSTELLATION
+
+<div align="center">
+
+<img src="https://ghchart.rshah.org/38bdf8/ihanzenithx-cloud" width="100%" alt="GitHub contribution graph"/>
+
+<br/>
+
+<sub>Every contribution is another star in the journey.</sub>
+
+</div>
+
+---
+
+## 09 / ACHIEVEMENT UNIVERSE
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=ihanzenithx-cloud&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&column=4" width="100%" alt="GitHub trophies"/>
+
+</div>
+
+---
+
+## 10 / THE PHILOSOPHY
+
+<div align="center">
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=150&color=0:020617,50:172554,100:312E81&text=THINK%20BEYOND%20LIMITS&fontSize=34&fontColor=FFFFFF&animation=fadeIn"/>
 
 ### DISCIPLINE × CURIOSITY × CONSISTENCY
 
-*"Explore the unknown. Build the future."*
+*Knowledge has no finish line.*
 
-<img width="100%" alt="Cosmic footer" src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=140&color=0:38BDF8,45:8B5CF6,100:030712" />
+*The universe has no shortage of mysteries.*
+
+*Every line of code is an opportunity to discover something new.*
+
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=LEARN+CONTINUOUSLY.;BUILD+WITH+PURPOSE.;EXPLORE+THE+UNKNOWN.;THE+JOURNEY+CONTINUES..." />
+
+</div>
+
+---
+
+<div align="center">
+
+## 🌌 END OF TRANSMISSION
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:312E81,35:1D4ED8,70:172554,100:020617&section=footer&animation=twinkling"/>
+
+**IHAN ZENITHX**
+
+`COSMIC INTELLIGENCE LAB`
+
+<a href="https://github.com/ihanzenithx-cloud">
+<img src="https://img.shields.io/badge/CONNECT_ON_GITHUB-020617?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<sub>Designed with curiosity. Powered by code. Inspired by the universe.</sub>
 
 </div>
