@@ -1,81 +1,113 @@
-# 🚀 Hey, I'm IHAN!
 
-### `IHAN.CLOUDX` | Aspiring AI & ML Engineer
+<div align="center">
 
-Welcome to my GitHub universe! 🌌
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:020617,35:1D4ED8,70:6D28D9,100:020617&text=IHAN%20%7C%20COSMIC%20AI&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Exploring%20Intelligence%20Beyond%20The%20Stars&descAlignY=58&descSize=16" width="100%" />
 
-I'm a student from **Bangladesh**, passionate about exploring the intersection of **Artificial Intelligence, Machine Learning, Astronomy, and Programming**.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Aspiring+AI+%26+ML+Engineer;Astronomy+Enthusiast;Python+Developer;Future+Computational+Astrophysicist" />
 
-I believe in learning consistently, building projects, and exploring the unknown.
+<br/>
+
+[![GitHub](https://img.shields.io/badge/GitHub-ihanzenithx--cloud-111827?style=for-the-badge&logo=github)](https://github.com/ihanzenithx-cloud)
+![Profile Views](https://komarev.com/ghpvc/?username=ihanzenithx-cloud&style=for-the-badge&color=2563EB)
+
+</div>
 
 ---
 
-## 🧠 About Me
+## 🌌 ABOUT ME
 
-- 🔭 Exploring Artificial Intelligence & Machine Learning.
+Hello! I'm **Ihan**, a student from Bangladesh 🇧🇩.
+
+I'm passionate about exploring the universe through the power of Artificial Intelligence, Science and Programming.
+
+- 🤖 Exploring Artificial Intelligence.
+- 🧠 Learning Machine Learning.
+- 🐍 Developing Python programming skills.
 - 🌌 Fascinated by Astronomy and Astrophysics.
-- 🐍 Learning Python from fundamentals to advanced concepts.
-- 🧪 Interested in Science and Computational Astrophysics.
-- 🚀 Building my knowledge one project at a time.
-- 🎯 Long-term goal: Become a Computational Astrophysicist.
+- 🔬 Interested in Computational Science.
+- 🚀 Building my knowledge through practical projects.
 
 ---
 
-## 💻 My Tech Interests
+## 🧠 MY SCIENTIFIC INTERESTS
 
-| Technology | Focus |
+<div align="center">
+
+| 🤖 Artificial Intelligence | 🌌 Astronomy & Space |
+|:---:|:---:|
+| Machine Learning | Astrophysics |
+| Deep Learning | Cosmology |
+| Neural Networks | Space Science |
+| Data Science | Computational Astronomy |
+
+</div>
+
+---
+
+## ⚡ TECHNOLOGIES & TOOLS
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,html,css,js,git,github,vscode&theme=dark" />
+
+</div>
+
+---
+
+## 🚀 MY PROJECTS
+
+| Project | Description |
 |---|---|
-| Python | Programming & Data Science |
-| AI | Artificial Intelligence |
-| ML | Machine Learning |
-| Astronomy | Astrophysics |
-| Git & GitHub | Version Control |
+| 🧠 AI Experiments | Exploring intelligent systems |
+| 🐍 Python Projects | Learning through coding |
+| 🌌 Astronomy Projects | Exploring space with code |
+| 📊 Data Science | Scientific data exploration |
+
+*More projects coming soon!*
 
 ---
 
-## 🚀 My Projects
-
-*Projects I'm learning to build and improve:*
-
-- 🧠 AI & Machine Learning Projects
-- 🌌 Astronomy & Space Science Projects
-- 🐍 Python Programming Projects
-- 📊 Data Analysis & Visualization
-
----
-
-## 📚 Currently Learning
+## 📚 CURRENTLY LEARNING
 
 - Python Programming
-- Machine Learning Fundamentals
 - Artificial Intelligence
+- Machine Learning Fundamentals
+- Mathematics for AI
 - Astronomy & Astrophysics
-- Mathematics for AI and Science
+- Data Analysis
 
 ---
 
-## 🎯 My Mission
+## 📊 GITHUB STATISTICS
 
-To combine the power of Artificial Intelligence with the mysteries of the universe.
+<div align="center">
 
-**Think scientifically. Learn continuously. Build consistently.**
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=ihanzenithx-cloud&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=8B5CF6" />
 
----
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ihanzenithx-cloud&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8" />
 
-## 📊 GitHub Statistics
+<br/>
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ihanzenithx-cloud&show_icons=true&theme=tokyonight&hide_border=true)
+<img width="90%" src="https://streak-stats.demolab.com?user=ihanzenithx-cloud&theme=tokyonight&hide_border=true&background=0D1117" />
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ihanzenithx-cloud&layout=compact&theme=tokyonight&hide_border=true)
-
----
-
-## 🌐 Connect With Me
-
-- GitHub: [@ihanzenithx-cloud](https://github.com/ihanzenithx-cloud)
+</div>
 
 ---
 
-<p align="center">
-  <b>🌌 Exploring the universe, one line of code at a time.</b>
-</p>
+## 🌠 MY MISSION
+
+To combine Artificial Intelligence, Machine Learning and Astronomy to explore the mysteries of our universe.
+
+> "Think beyond limits. Explore beyond horizons."
+
+---
+
+<div align="center">
+
+### 🌌 DISCIPLINE • CURIOSITY • CONSISTENCY
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:2563EB,100:7C3AED&height=120&section=footer" width="100%" />
+
+**Thanks for visiting my cosmic universe! 🚀**
+
+</div>
